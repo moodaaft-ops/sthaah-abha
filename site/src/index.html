@@ -122,12 +122,12 @@
 
   /* ---------- hero ---------- */
   .hero{position:relative;min-height:min(94vh,900px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--night);overflow:hidden}
-  .hero .bg{position:absolute;inset:0 0 0 -14%;display:block}
+  .hero .bg{position:absolute;inset:0;display:block}
   .hero .bg img{width:100%;height:100%;object-fit:cover;object-position:28% 62%;animation:kb 16s ease-out both}
   .hero::before{content:"";position:absolute;inset:0;z-index:1;background:
     linear-gradient(to left,rgba(22,12,44,.94) 0%,rgba(22,12,44,.78) 30%,rgba(22,12,44,.18) 58%,rgba(22,12,44,0) 75%),
     linear-gradient(to top,rgba(22,12,44,.9) 0%,rgba(22,12,44,0) 38%)}
-  .hero .inner{position:relative;z-index:2;padding-top:130px;padding-bottom:36px}
+  .hero .inner{position:relative;z-index:2;width:100%;padding-top:130px;padding-bottom:36px}
   .hero .copy{max-width:540px}
   .live{display:inline-flex;align-items:center;gap:9px;background:rgba(155,227,200,.12);color:var(--mint);border:1px solid rgba(155,227,200,.38);padding:5px 15px 5px 13px;border-radius:999px;font-size:.92rem;font-weight:600;backdrop-filter:blur(4px)}
   .live i{width:9px;height:9px;border-radius:50%;background:var(--green);animation:pulse 1.8s infinite}
@@ -232,7 +232,7 @@
   .final{position:relative;color:#fff;text-align:center;padding:130px 0;overflow:hidden;background:var(--night)}
   .final .bg{position:absolute;inset:0}
   .final .bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
-  .final::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at center,rgba(22,12,44,.78) 0%,rgba(22,12,44,.9) 65%)}
+  .final::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at center,rgba(22,12,44,.66) 0%,rgba(22,12,44,.88) 70%)}
   .final .wrap{position:relative;z-index:2}
   .final p{color:#d8d0ee;margin-bottom:18px;font-size:1.1rem}
   .final .big-num{display:inline-block;font-family:var(--display);font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;margin:4px 0 26px;color:#fff;text-decoration:none;letter-spacing:1px}
